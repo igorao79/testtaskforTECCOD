@@ -8,7 +8,7 @@ export default {
     extend: {
       fontFamily: {
         'blast': ['Blast', 'system-ui', 'sans-serif'],
-        'mavoble': ['Mavoble', 'system-ui', 'sans-serif'],
+        'babypop': ['BabyPop', 'system-ui', 'sans-serif'],
       },
     },
   },

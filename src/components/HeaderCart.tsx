@@ -51,7 +51,7 @@ export const HeaderCart = ({
   }, [selectedServices]);
 
   const totalItems = selectedServices.reduce((sum, service) => sum + service.quantity, 0);
-  const displayTotalItems = totalItems > 10 ? '10+' : totalItems.toString();
+  const iconBadgeText = totalItems > 10 ? '10+' : totalItems.toString();
 
   const handleCheckout = () => {
     setIsLoading(true);
@@ -98,7 +98,7 @@ export const HeaderCart = ({
 
         {totalItems > 0 && (
           <span className="absolute -top-1 -right-1 bg-red-500 text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">
-            {totalItems}
+            {iconBadgeText}
           </span>
         )}
       </button>
@@ -113,7 +113,7 @@ export const HeaderCart = ({
             {/* Modal Header */}
             <div className="flex items-center justify-between p-6 border-b">
               <h3 className="text-lg font-semibold text-gray-900">
-                Корзина ({displayTotalItems})
+                Корзина ({totalItems})
               </h3>
               <button
                 onClick={() => setIsModalOpen(false)}
